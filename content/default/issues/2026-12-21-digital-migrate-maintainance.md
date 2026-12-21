@@ -7,7 +7,7 @@ date: 2026-12-21 09:30:00
 
 status: "scheduled"
 
-pinned:
+pinned: top
 
 duration: 6 hours
 
