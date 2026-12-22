@@ -5,15 +5,15 @@ draft: false
 
 date: 2026-12-22 09:00:00
 
-status: "scheduled"
-
-pinned: top
+status: "resolved"
 
 duration: 1 hours
 
 max_severity: down
 
 current_severity: maintenance
+
+resolved_on: 2026-12-22 10:00:00
 
 affected:
   - digital.lib.ksulib.net
